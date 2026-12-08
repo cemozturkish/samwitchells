@@ -12,6 +12,9 @@ The site is a single page: the silver logo on black.
 - `robots.txt` — blocks AI training crawlers; search engines stay allowed. The
   homepage also carries a copyright line and a `tdm-reservation` meta tag that
   reserves the music, lyrics and artwork from AI training and data mining.
+- `.well-known/tdmrep.json` — the same reservation for the whole site, so it also
+  covers files fetched on their own, such as the logo. `_config.yml` tells
+  Jekyll to publish this dot-folder; folders starting with `_` stay offline.
 
 ## Parked pages
 
