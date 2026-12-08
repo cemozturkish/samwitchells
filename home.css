@@ -103,6 +103,20 @@ body {
   border-radius: 12px;
 }
 
+/* Rights notice: small print at the foot of the screen. */
+.rights {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  padding: 0 16px;
+  text-align: center;
+  font: 10px/1.4 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.32);
+  pointer-events: none;
+}
+
 @keyframes listen-in {
   to { opacity: 0.9; }
 }

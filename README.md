@@ -9,6 +9,9 @@ The site is a single page: the silver logo on black.
   `python3 _tools/build_logo_maps.py` (needs pillow, numpy, scipy). Re-run it
   if the logo artwork changes.
 - `404.html` — sends any other URL back to the homepage.
+- `robots.txt` — blocks AI training crawlers; search engines stay allowed. The
+  homepage also carries a copyright line and a `tdm-reservation` meta tag that
+  reserves the music, lyrics and artwork from AI training and data mining.
 
 ## Parked pages
 
