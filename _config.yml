@@ -1,0 +1,6 @@
+# GitHub Pages builds this site with Jekyll, which skips dot-folders by default.
+# Publish .well-known so /.well-known/tdmrep.json (the site-wide AI-training and
+# text-and-data-mining reservation) is served. Folders starting with "_"
+# (_parked, _tools) stay unpublished.
+include:
+  - .well-known
